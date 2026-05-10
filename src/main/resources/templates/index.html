@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+
+        <button class="navbar-toggler"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="/">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#">Link</a>
+                </li>
+
+                <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle"
+                       href="#"
+                       role="button"
+                       data-bs-toggle="dropdown">
+
+                        Dropdown
+                    </a>
+
+                    <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">Action</a></li>
+                        <li><a class="dropdown-item" href="#">Another action</a></li>
+                        <li><hr class="dropdown-divider"></li>
+                        <li><a class="dropdown-item" href="#">Something else here</a></li>
+                    </ul>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link disabled">Disabled</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="/productos/listar">CRUD</a>
+                </li>
+
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2"
+                       type="search"
+                       placeholder="Search">
+
+                <button class="btn btn-outline-success"
+                        type="submit">
+
+                    Search
+                </button>
+            </form>
+
+        </div>
+    </div>
+</nav>
+
+<!-- CARRUSEL -->
+<div id="carouselExampleCaptions"
+     class="carousel slide"
+     data-bs-ride="carousel">
+
+    <div class="carousel-indicators">
+        <button type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="0"
+                class="active">
+        </button>
+
+        <button type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="1">
+        </button>
+
+        <button type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide-to="2">
+        </button>
+    </div>
+
+    <div class="carousel-inner">
+
+        <div class="carousel-item active" data-bs-interval="3000">
+            <img src="/slider01.png" class="d-block w-100" alt="">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>First slide label</h5>
+                <p>Some representative placeholder content for the first slide.</p>
+            </div>
+        </div>
+
+        <div class="carousel-item" data-bs-interval="3000">
+            <img src="/slider02.webp" class="d-block w-100" alt="">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>Second slide label</h5>
+                <p>Some representative placeholder content for the second slide.</p>
+            </div>
+        </div>
+
+        <div class="carousel-item" data-bs-interval="3000">
+            <img src="/slider03.jpg" class="d-block w-100" alt="">
+            <div class="carousel-caption d-none d-md-block">
+                <h5>Third slide label</h5>
+                <p>Some representative placeholder content for the third slide.</p>
+            </div>
+        </div>
+
+    </div>
+
+    <button class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+
+        <span class="carousel-control-prev-icon"></span>
+    </button>
+
+    <button class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+
+        <span class="carousel-control-next-icon"></span>
+    </button>
+</div>
+
+<h1 class="text-center mt-4 mb-4">Productos</h1>
+
+<div class="d-flex flex-wrap gap-2 justify-content-center">
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico08.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico01.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico02.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico03.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico04.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico05.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico06.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+    <div class="card" style="width:13rem;">
+        <img src="/ceramico07.webp" class="card-img-top" alt="">
+        <div class="card-body">
+            <h5 class="card-title">KAVALA MARFIL</h5>
+            <p class="card-text">60 x 60</p>
+            <a href="#" class="btn btn-primary">Comprar</a>
+        </div>
+    </div>
+
+</div>
+
+<footer class="mb-5 mt-5 bg-dark text-info pt-3 pb-2 text-center">
+    <p>© Copyright 2026 - Todos los derechos reservados Hatun Wasi SRL</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
